@@ -1,0 +1,438 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Our Story ❤️</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700&family=Playfair+Display:wght@500;700&display=swap"
+    rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <!-- شاشة الباسورد السينمائية -->
+  <div id="passwordScreen" class="password-screen">
+
+    <div class="password-particles"></div>
+    <div class="password-hearts"></div>
+    <div class="password-stars"></div>
+
+    <div class="password-content">
+
+      <div class="center-heart">
+        <div class="heart-glow"></div>
+        <div class="heart-main">♥</div>
+      </div>
+
+      <p class="password-intro">
+        قبل ما تدخل عالمنا... ❤️
+      </p>
+
+
+
+      <p class="password-instruction">
+        اكتب الباسورد علشان نبدأ حكايتنا
+      </p>
+
+      <div class="password-input-wrapper">
+
+        <input type="password" id="passwordInput" class="password-input" placeholder="اكتب الباسورد هنا...">
+
+        <button id="togglePassword" class="toggle-password">
+          👁️
+        </button>
+
+      </div>
+
+      <p id="passwordError" class="password-error">
+        الباسورد مش صح... جرب تاني ❤️
+      </p>
+
+      <button id="openStoryBtn" class="open-story-btn">
+        open❤️
+      </button>
+
+    </div>
+
+  </div>
+
+
+  <!-- رسالة الترحيب السينمائية -->
+  <div id="welcomeScreen" class="welcome-screen hidden">
+
+    <div class="welcome-content">
+
+      <h1 class="welcome-title">
+        أهلًا بيك في حكايتنا... ❤️
+      </h1>
+
+      <p class="welcome-subtitle">
+        مهما بيطول الغياب بينا مبقدرش استغنى عنك ولا بعرف اعدى اي حاجه من غيرك كل حاجة بتبقى كويسه وانت موجود لو عيشت
+        عمرى كله اقول قد ايه انا بحبك والله ما هيكفى اللى فقلبى ليك ربنا يخليك ليا واشوفك احسن واحد فالدنيا كلها
+        ❤️ كل حاجة عيشناها سوا فالوحشه قبل الحلوه والحلو اللى بينا قادر يمحى اي حاجه وحشه عدينا بيها
+      </p>
+
+      <button id="welcomeNextBtn" class="welcome-next-btn">
+        Next ❤️
+      </button>
+
+    </div>
+
+  </div>
+
+
+  <!-- الموقع الرئيسي -->
+  <main id="site" class="site hidden">
+
+    <div class="hearts"></div>
+
+
+    <!-- البداية -->
+    <section class="hero">
+
+      <p class="small">
+        إلى أجمل شخص في حياتي
+      </p>
+
+      <h1>
+        Our Story <span>♥</span>
+      </h1>
+
+      <p class="subtitle">
+        كل لحظة معك أصبحت ذكرى أحبها
+      </p>
+
+    </section>
+
+
+    <!-- Timeline قصة الحب -->
+    <section class="card timeline-section">
+
+      <div class="card-icon">
+        �
+      </div>
+
+      <h2>
+        بداية حكايتنا
+      </h2>
+
+      <div class="timeline">
+
+        <div class="timeline-item">
+          <div class="timeline-date">
+            📅 أول مرة اتكلمنا
+          </div>
+          <div class="timeline-content">
+            <p>28\10\2023</p>
+          </div>
+        </div>
+
+        <div class="timeline-item">
+          <div class="timeline-date">
+            🌟 أول خروجة
+          </div>
+          <div class="timeline-content">
+            <p>30\8\2025
+            </p>
+          </div>
+        </div>
+
+
+        <div class="timeline-item">
+          <div class="timeline-date">
+            ❤️ أول "I love you"
+          </div>
+          <div class="timeline-content">
+            <p>2\11\2023</p>
+          </div>
+        </div>
+
+      </div>
+
+    </section>
+
+
+    <!-- رسالة تظهر حرف حرف -->
+    <section class="card typewriter-section">
+
+      <div class="card-icon">
+        💬
+      </div>
+
+      <h2>
+        رسالة من القلب
+      </h2>
+
+      <div class="typewriter-text" id="typewriterText">
+        عايزاك تعرف اني بحبك اوي اوي، وملقتش احلي من الفكره دي اعملها عشان اجمع فيها كل حاجه عايزه اقولهالك وبتوصف حبي
+        ليك،
+        وربنا يخليك ليا يارب❣️
+        وكل ثانيه بتعدي بحبك اكتر من اللي قبلها❣️
+        اجمل حاجه حصلتلي انك دايما جزء من حياتي❣️
+        بحب كل تفاصيلك وتفاصيلنا سوا حتي الحاجات الصغيره اللي يمكن مش واخد بالك منها، وبحب الوقت اللي بيجمعنا، وبحب
+        وجودك في
+        حياتي❤❤❤❤❤
+        اول مره حسيت ب حب من ناحيتك مكنتش اعرف انك هتبقي الشخص اللي هحب وجوده في حياتي بالشكل دا، واتمني انك تفضل معايا
+        دايما
+        ونكسب اي حد راهن علي فشل علاقتنا ❤
+        يمكن الكلام مش كفايه عشان اوصفلك بحبك قد ايه بس اتمني كل تصرف مني يوصلك احساسي، ويخليك عارف مكانتك عندي وقد ايه
+        بخاف
+        عليك وعيزاك احسن من اي كد واي حاجه❤❤
+        نفسي الايام الجايه تكون احلي من اللي فاتت، ونفضل جمب بعض،ونحب بعض ونهتم بتفصيل بعض اكتر، ونعمل ذكرايات اكتر
+        ونفتكرها
+        واحنا مبسوطين❤
+      </div>
+
+    </section>
+
+
+    <!-- الصور Polaroid -->
+    <section class="card memories">
+
+      <div class="card-icon">
+        📸
+      </div>
+
+      <h2>
+        اضغط على كل صوره
+      </h2>
+
+      <div class="polaroid-gallery">
+
+        <div class="polaroid" style="transform: rotate(-3deg);"
+          data-message="يوم ما قولتلك بحبك، عرفت إن حياتي بقت احلى . كل لحظة معاك بقيت أجمل ذكرى."
+          data-title="يوم الحب">
+          <img src="https://res.cloudinary.com/dvc3zpg1i/image/upload/v1774384432/clients/s90rnh7trja1q7fjaqh9.jpg"
+            alt="ذكرى 1">
+
+        </div>
+
+        <div class="polaroid" style="transform: rotate(2deg);"
+          data-message="أول خروجة لينا سوا، الدنيا كان ليها احساس تانى . قعدتنا و ضحكتنا لسه في فكراها لحد دلوقتي."
+          data-title="أول خروجة">
+          <img src="https://res.cloudinary.com/dvc3zpg1i/image/upload/v1774316793/clients/drrbfybauxzk97jnioa5.jpg"
+            alt="ذكرى 2">
+
+        </div>
+
+        <div class="polaroid" style="transform: rotate(-2deg);" data-message=" وجودك جنبي بيخلى كل حاجة سهلة."
+          data-title="حنيتك">
+          <img src="https://res.cloudinary.com/dvc3zpg1i/image/upload/v1774316803/clients/atgrblgolaoo3qphtwrd.jpg"
+            alt="ذكرى 3">
+
+        </div>
+
+        <div class="polaroid" style="transform: rotate(3deg);"
+          data-message="معاك الدنيا أحلى، وكل يوم بيجمعنا بيبقى ذكرى عزيزة على قلبي." data-title="معاك">
+          <img src="https://res.cloudinary.com/dvc3zpg1i/image/upload/v1774316812/clients/uneya366dlrm3rog3n8m.jpg"
+            alt="ذكرى 4">
+
+        </div>
+
+      </div>
+
+    </section>
+
+
+    <!-- رسائل مخفية -->
+    <section class="card hidden-messages">
+
+      <div class="card-icon">
+        💌
+      </div>
+
+      <h2>
+        اضغط 5 مرات
+      </h2>
+
+      <button id="openMessageBtn" class="message-btn">
+        افتح الرسالة ❤️
+      </button>
+
+      <div id="hiddenMessage" class="hidden-message">
+        <p id="messageText"></p>
+      </div>
+
+    </section>
+
+
+    <!-- العداد -->
+    <section class="counter-section">
+
+      <h2>
+        قصتنا بدأت من
+      </h2>
+
+      <p class="date">
+        28\10\2023
+      </p>
+
+      <div class="counter">
+
+        <div>
+          <strong id="days">0</strong>
+          <span>يوم</span>
+        </div>
+
+        <div>
+          <strong id="hours">0</strong>
+          <span>ساعة</span>
+        </div>
+
+        <div>
+          <strong id="minutes">0</strong>
+          <span>دقيقة</span>
+        </div>
+
+        <div>
+          <strong id="seconds">0</strong>
+          <span>ثانية</span>
+        </div>
+
+      </div>
+
+    </section>
+
+
+    <!-- الموسيقى -->
+    <section class="card music">
+
+      <div class="card-icon">
+        🎵
+      </div>
+
+      <h2>
+        أغنيتنا
+      </h2>
+
+      <p class="song-name">
+        نور عيني 😍
+      </p>
+
+      <button id="musicBtn" class="music-btn">
+        ▶ تشغيل الموسيقى
+      </button>
+
+      <audio id="audio" loop>
+
+        <source src="https://res.cloudinary.com/dvc3zpg1i/video/upload/v1774379668/clients/nkpzaduglwexaqjmozha.mp4"
+          type="audio/mpeg">
+
+      </audio>
+
+    </section>
+
+
+    <!-- لو رجع بيا الزمن -->
+    <section class="card time-travel">
+
+      <div class="card-icon">
+        ⏳
+      </div>
+
+      <h2>
+        لو رجع بيا الزمن
+      </h2>
+
+      <p class="time-travel-text">
+        "لو رجع بيا الزمن لأول يوم قابلتك فيه، هختارك تاني... من غير تردد."
+      </p>
+
+    </section>
+
+
+    <!-- السؤال الأخير -->
+    <section class="card final-question">
+
+      <div class="card-icon">
+        💍
+      </div>
+
+      <h2>
+        سؤال ليك
+      </h2>
+
+      <p class="question-text">
+        فاضى ال 60 سنه الجايين نعيشهم سوا؟ ❤️
+      </p>
+
+      <div class="answer-buttons">
+
+        <button id="yesBtn" class="answer-btn yes">
+          أكيد ❤️
+        </button>
+
+        <button id="ofCourseBtn" class="answer-btn of-course">
+          طبعًا ❤️
+        </button>
+
+      </div>
+
+    </section>
+
+
+    <!-- النهاية -->
+    <section class="final">
+
+      <div class="big-heart">
+        ♥
+      </div>
+
+      <h2>
+        I LOVE YOU MORY ❤️
+      </h2>
+
+      <p>
+        وهذه مجرد بداية قصتنا
+      </p>
+
+    </section>
+
+
+    <!-- المفاجأة -->
+    <div id="surprise" class="surprise hidden">
+
+      <div class="surprise-content">
+
+        <div class="surprise-hearts"></div>
+
+        <div class="surprise-stars"></div>
+
+        <h1 class="surprise-title">
+          بحبك ❤️
+        </h1>
+
+        <p class="surprise-message">
+          أنت أجمل هدية في حياتي
+        </p>
+
+        <div class="surprise-heart">
+          ♥
+        </div>
+
+      </div>
+
+    </div>
+
+
+    <footer>
+      Made with ❤️ for you
+    </footer>
+
+  </main>
+
+
+  <script src="script.js"></script>
+
+</body>
+
+</html>
